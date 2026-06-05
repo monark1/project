@@ -1,1 +1,56 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #333;
+  line-height: 1.5;
+}
+
+button {
+  font-family: inherit;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+input[type="text"] {
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 5px 8px;
+  border: 1px solid #ccc;
+}
+
+/* Lifecycle hook colours — for the log panel */
+.hook-constructor  { color: #888; }
+.hook-onchanges    { color: #7c3aed; }
+.hook-oninit       { color: #2563eb; }
+.hook-docheck      { color: #d97706; }
+.hook-aci          { color: #059669; }
+.hook-acc          { color: #0d9488; }
+.hook-avi          { color: #db2777; }
+.hook-avc          { color: #ea580c; }
+.hook-ondestroy    { color: #dc2626; }
+
+.strategy-active {
+  color: green;
+  font-size: 0.75rem;
+}
+
+.strategy-detached {
+  color: red;
+  font-size: 0.75rem;
+}
